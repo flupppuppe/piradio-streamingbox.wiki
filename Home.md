@@ -99,29 +99,29 @@ $ nano stream_configuration.cfg</pre>
 
 
 #############################################################
-# LOCUS REVEIL: DARKICE CONFIG FOR MONO OR STEREO STREAMING #
+#+ LOCUS REVEIL: DARKICE CONFIG FOR MONO OR STEREO STREAMING #
 #############################################################
 
 
-# this section describes general aspects of the live streaming session
+#+ this section describes general aspects of the live streaming session
 
 [general]
 duration        = 0         # duration of encoding, in seconds. 0 means forever
 bufferSecs      = 5         # size of internal slip buffer, in seconds
 reconnect       = yes       # reconnect to the server(s) if disconnected
 
-# this section describes the audio input that will be streamed - here stereo; change channel to 1 for mono
+#+ this section describes the audio input that will be streamed - here stereo; change channel to 1 for mono
 
 [input]
 device          = plughw:1,0    # OSS DSP soundcard device for the audio input
 sampleRate      = 44100        # sample rate in Hz. try 44100; reduce to 22050 as necessary, eg for slow connection
 bitsPerSample   = 16        # bits per sample. try 16
 channel         = 1         # channels. 1 = mono, 2 = stereo
-
-# this section describes a streaming connection to the Locus Sonus server with stream-name 'reveil_test-1.ogg'
-
-# to listen, go to the soundmap at http://locusonus.org/soundmap/ and from the upper right choose 'i' for info, then 'login' then choose to set up a microphone
-# an email announces your account is activated after verification by the moderator
+ 
+#+ this section describes a streaming connection to the Locus Sonus server with stream-name 'reveil_test-1.ogg'
+ 
+#+ to listen, go to the soundmap at http://locusonus.org/soundmap/ and from the upper right choose 'i' for info, then 'login' then choose to set up a microphone
+#+ an email announces your account is activated after verification by the moderator
 
 [icecast2-0]
 
@@ -184,7 +184,7 @@ network={
     id_str="location1"
 }
 
-# Mein zweiter Router
+#+ Mein zweiter Router
 network={
     ssid="WLANRouter2"
     psk="mein_passwort2"
@@ -234,7 +234,7 @@ if [ `ps -e | grep -c $(basename $0)` -gt 2 ]; then echo $(basename $0) is alrea
 
 running=true
 
-# show that skript has started
+#+ show that skript has started
 $cmd_signal_ready
 
 if pgrep darkice; then
